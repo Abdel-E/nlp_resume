@@ -19,6 +19,7 @@ An NLP-powered resume scoring tool that uses TF-IDF and semantic similarity to m
   - [v2: Weight Rebalancing](#v2-weight-rebalancing)
   - [v3: Keyword Category Matching](#v3-keyword-category-matching)
   - [v4: Education Matching](#v4-education-matching)
+  - [v5: Technical Experience Weighting](#v5-final-weight-tuning)
 - [Final Architecture](#final-architecture)
 - [Limitations & Future Work](#limitations--future-work)
 
