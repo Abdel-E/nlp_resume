@@ -1,4 +1,4 @@
-# Resume Scorer
+# NLP Resume Scorer
 
 An NLP-powered resume scoring tool that uses TF-IDF and semantic similarity to match resumes against job descriptions, with LLM-generated improvement suggestions.
 
