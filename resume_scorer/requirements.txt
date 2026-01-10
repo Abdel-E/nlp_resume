@@ -1,0 +1,6 @@
+pymupdf
+scikit-learn
+sentence-transformers
+torch
+google-generativeai
+python-dotenv
