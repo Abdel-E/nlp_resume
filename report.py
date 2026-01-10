@@ -2,9 +2,8 @@
 from datetime import datetime
 from pathlib import Path
 from docx import Document
-from docx.shared import Pt, Inches
+from docx.shared import Pt
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-import re
 
 
 def save_optimized_resume(
