@@ -14,9 +14,9 @@ RESUME_SECTIONS = {
 }
 
 JOB_SECTIONS = {
-    "requirements": r"(required\s+)?(qualifications?|requirements?|skills)|must\s+have|what\s+we.*(look|need)|about\s+you|who\s+you\s+are",
-    "responsibilities": r"responsibilit(y|ies)|duties|what\s+you.*(do|work)|the\s+role|about\s+the\s+role|what\s+you\s+will\s+do",
-    "preferred": r"preferred|nice\s+to\s+have|bonus|desired|additional",
+    "requirements": r"qualifications?|requirements?|about\s+you|who\s+you\s+are|competenc(y|ies)|what\s+we.*(look|need)|must\s+have|looking\s+for",
+    "responsibilities": r"responsibilit(y|ies)|duties|what\s+you.*(do|will)|the\s+role|about\s+the\s+role|day\s+in\s+the\s+life|in\s+this\s+role",
+    "preferred": r"preferred|nice\s+to\s+have|bonus|desired|additional|\bplus\b",
 }
 
 
@@ -56,7 +56,7 @@ def split_into_sections(text: str, section_patterns: dict) -> dict:
             clean_line = re.sub(r"[:\-–—]", "", stripped).strip().lower()
             
             for section_name, pattern in section_patterns.items():
-                if re.match(f"^{pattern}$", clean_line, re.IGNORECASE):
+                if re.search(pattern, clean_line, re.IGNORECASE):
                     current_section = section_name
                     break
             else:

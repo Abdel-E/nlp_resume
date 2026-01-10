@@ -135,7 +135,7 @@ def score_sections(resume_sections: dict, job_sections: dict) -> dict:
     )
     
     # Final score: base + keyword bonus + education bonus
-    final_score = (base_score * 0.60) + (keyword_score * 0.25) + (edu_score * 0.15)
+    final_score = (base_score * 0.50) + (keyword_score * 0.35) + (edu_score * 0.15)
     
     return {
         "final_score": round(final_score * 100, 2),

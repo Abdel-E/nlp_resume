@@ -1,1 +1,6 @@
 .env
+
+# Reports and generated files
+*.md
+!README.md
+*.pdf
