@@ -417,6 +417,23 @@ Final = (base × 0.60) + (keyword × 0.25) + (education × 0.15)
 
 ---
 
+### v5: Final Weight Tuning
+**Testing**: Ran against a healthcare company (Garner) full-stack internship.
+
+**Problem**: Score was 56% despite near-perfect technical match (React, Python, Node, Docker, AWS all present). Domain mismatch was penalizing too heavily.
+
+**Fix**: Boosted keyword matching weight further:
+
+```
+pythonfinal_score = (base_score * 0.50) + (keyword_score * 0.35) + (edu_score * 0.15)
+```
+
+**Result**: 56% → 63.5%
+
+This better reflects reality: for internships, technical skills matter more than domain experience.
+
+---
+
 ## Final Architecture
 
 ```
